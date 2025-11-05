@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Study Notes: Atoms and Cells</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Prompt', sans-serif;
+            background-image: linear-gradient(to top, #f3e7e9 0%, #e3eeff 99%, #e3eeff 100%);
+        }
+        .note-card {
+            background-color: white;
+            border-radius: 1.5rem; /* More rounded */
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+            padding: 1.5rem 2rem; /* More padding */
+            margin-bottom: 2rem;
+            border: 1px solid #ffffff;
+            overflow: hidden; /* To contain decorations */
+            position: relative;
+        }
+        .card-header {
+            font-size: 1.75rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+        }
+        .card-header span {
+            font-size: 2rem;
+            margin-right: 0.75rem;
+        }
+        /* Corner decoration */
+        .note-card::before {
+            content: '🧬';
+            position: absolute;
+            top: -20px;
+            left: -20px;
+            font-size: 4rem;
+            opacity: 0.1;
+            transform: rotate(-15deg);
+        }
+    </style>
+</head>
+<body class="min-h-screen p-4 md:p-8">
+
+    <main class="max-w-4xl mx-auto">
+
+        <header class="text-center mb-10">
+            <h1 class="text-4xl md:text-6xl font-bold" style="color: #4a5568;">
+                Study Notes
+            </h1>
+            <h1 class="text-5xl md:text-7xl font-bold" style="background: linear-gradient(to right, #6366F1, #EC4899); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">
+                Atoms and Cells
+            </h1>
+            <p class="text-2xl md:text-3xl font-bold" style="color: #4a5568;">
+                (บันทึกช่วยจำ: อะตอม และ เซลล์)
+            </p>
+        </header>
+
+        <!-- The Big Mix-Up! -->
+        <section class="note-card">
+            <h2 class="card-header" style="color: #D946EF;">
+                <span>🤔</span>
+                The Big Mix-Up! (ความสับสนครั้งใหญ่!)
+            </h2>
+            <p class="text-lg text-gray-700 mb-4">
+                In the video, a student named Dimitri is cleaning. He thinks he knows how to organize the science models.
+                <br>
+                <span class="text-md text-gray-600">(ในวิดีโอ นักเรียนชื่อดิมิทรี กำลังทำความสะอาด เขาคิดว่าเขารู้วิธีจัดเรียงโมเดลวิทยาศาสตร์)</span>
+            </p>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <!-- Life Science Box -->
+                <div class="bg-pink-50 p-4 rounded-xl border-2 border-dashed border-pink-300">
+                    <h3 class="font-bold text-lg text-pink-700">Dimitri's Idea (สิ่งที่ดิมิทรีคิด):</h3>
+                    <p class="text-lg text-pink-900 mt-2">
+                        <span class="text-3xl mr-2">🦠</span>
+                        <strong>Cells (เซลล์)</strong> go in the "Life Science" (วิทยาศาสตร์สิ่งมีชีวิต) box.
+                    </p>
+                </div>
+                <!-- Physical Science Box -->
+                <div class="bg-blue-50 p-4 rounded-xl border-2 border-dashed border-blue-300">
+                     <h3 class="font-bold text-lg text-blue-700">Dimitri's Idea (สิ่งที่ดิมิทรีคิด):</h3>
+                    <p class="text-lg text-blue-900 mt-2">
+                        <span class="text-3xl mr-2">⚛️</span>
+                        <strong>Atoms (อะตอม)</strong> go in the "Physical Science" (วิทยาศาสตร์กายภาพ) box.
+                    </p>
+                </div>
+            </div>
+
+            <p class="text-center text-xl font-bold text-red-600 mt-6 p-3 bg-red-50 rounded-lg">
+                This is a <strong>common misconception</strong>! (นี่คือความเข้าใจผิดที่พบบ่อย!)
+                <br>
+                Let's find out why. (มาดูกันว่าทำไม)
+            </p>
+        </section>
+
+        <!-- Mistake vs. Truth -->
+        <section class="note-card">
+            <h2 class="card-header" style="color: #10B981;">
+                <span>⚖️</span>
+                Mistake vs. Truth (ข้อผิดพลาด vs. ความจริง)
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- The Mistake -->
+                <div class="bg-red-50 p-6 rounded-2xl border-2 border-red-200 shadow-inner">
+                    <h3 class="text-2xl font-bold text-red-600 flex items-center mb-3">
+                        <span class="text-3xl mr-2">❌</span>
+                        The Mistake (ข้อผิดพลาด)
+                    </h3>
+                    <p class="text-lg text-gray-700 mb-2">
+                        Living things (like people) are made of <strong>Cells</strong>.
+                        <br>
+                        <span class="text-md text-gray-600">(สิ่งมีชีวิต (เช่น คน) ทำจาก <strong>เซลล์</strong>)</span>
+                    </p>
+                    <p class="text-lg text-gray-700">
+                        Non-living things (like rocks) are made of <strong>Atoms</strong>.
+                        <br>
+                        <span class="text-md text-gray-600">(สิ่งไม่มีชีวิต (เช่น หิน) ทำจาก <strong>อะตอม</strong>)</span>
+                    </p>
+                    <hr class="my-4 border-red-200">
+                    <p class="text-lg font-semibold text-red-700">
+                        Big Idea: Living and Non-living things are made of different stuff.
+                        <br>
+                        <span class="text-md text-red-600">(สรุปความคิด: สิ่งมีชีวิตและสิ่งไม่มีชีวิตทำจากของคนละอย่างกัน)</span>
+                    </p>
+                </div>
+                <!-- The Truth -->
+                <div class="bg-green-50 p-6 rounded-2xl border-2 border-green-200 shadow-inner">
+                    <h3 class="text-2xl font-bold text-green-600 flex items-center mb-3">
+                        <span class="text-3xl mr-2">✅</span>
+                        The Real Truth! (ความจริง!)
+                    </h3>
+                    <p class="text-lg text-gray-700 mb-2">
+                        Living things are made of <strong>Cells</strong>.
+                        <br>
+                        <span class="text-md text-gray-600">(สิ่งมีชีวิตทำจาก <strong>เซลล์</strong>)</span>
+                        <span class="font-bold text-green-700 ml-1">Correct! (ถูกต้อง!)</span>
+                    </p>
+                    <p class="text-lg font-bold text-green-700">
+                        EVERYTHING (both living and non-living) is made of ATOMS!
+                        <br>
+                        <span class="text-md font-semibold text-green-600">(ทุกสิ่งอย่าง (ทั้งที่มีชีวิตและไม่มีชีวิต) ล้วนทำมาจาก อะตอม!)</span>
+                    </p>
+                    <hr class="my-4 border-green-200">
+                    <p class="text-lg font-semibold text-green-700">
+                        Real Idea: A cell is ALSO built from atoms!
+                        <br>
+                        <span class="text-md text-green-600">(ความจริงคือ: เซลล์ก็สร้างมาจากอะตอมเหมือนกัน!)</span>
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Do We Get Confused? -->
+        <section class="note-card">
+            <h2 class="card-header" style="color: #F59E0B;">
+                <span>❓</span>
+                Why Do We Get Confused? (ทำไมเราถึงสับสน?)
+            </h2>
+            <p class="text-lg text-gray-700 mb-4">
+                It's easy to get confused because of how we learn science in two parts.
+                <br>
+                <span class="text-md text-gray-600">(เป็นเรื่องง่ายที่จะสับสนเพราะเราเรียนวิทยาศาสตร์เป็นสองส่วน)</span>
+            </p>
+            <div class="space-y-4">
+                <!-- Life Science -->
+                <div class="bg-gray-50 p-4 rounded-lg">
+                    <h3 class="text-xl font-bold text-gray-800">1️⃣ Life Science (วิทยาศาสตร์สิ่งมีชีวิต)</h3>
+                    <p class="text-lg text-gray-700 mt-1">
+                        What we learn: "Cells are the smallest unit of <strong>life</strong>."
+                        <br>
+                        <span class="text-md text-gray-600">(สิ่งที่เราเรียน: "เซลล์คือหน่วยที่เล็กที่สุดของ <strong>สิ่งมีชีวิต</strong>")</span>
+                    </p>
+                    <p class="text-lg font-semibold text-green-600">Is it true? Yes! (จริงไหม? จริง!)</span></p>
+                </div>
+                <!-- Physical Science -->
+                <div class="bg-gray-50 p-4 rounded-lg">
+                    <h3 class="text-xl font-bold text-gray-800">2️⃣ Physical Science (วิทยาศาสตร์กายภาพ)</h3>
+                    <p class="text-lg text-gray-700 mt-1">
+                        What we learn: "Atoms are the smallest unit of <strong>matter</strong>."
+                        <br>
+                        <span class="text-md text-gray-600">(สิ่งที่เราเรียน: "อะตอมคือหน่วยที่เล็กที่สุดของ <strong>สสาร</strong>")</span>
+                    </p>
+                    <p class="text-lg font-semibold text-green-600">Is it true? Yes! (จริงไหม? จริง!)</span></p>
+                </div>
+            </div>
+            <!-- The Missing Link -->
+            <div class="mt-6 p-4 rounded-xl" style="background-color: #FEF3C7;">
+                <h3 class="text-xl font-bold flex items-center" style="color: #D97706;">
+                    <span class="text-2xl mr-2">🔗</span>
+                    The Missing Link (สิ่งที่ขาดหายไป)
+                </h3>
+                <p class="text-lg text-gray-700 mt-2">
+                    We forget one very important fact:
+                    <br>
+                    <span class="text-md text-gray-600">(เราลืมความจริงที่สำคัญมากหนึ่งข้อไป:)</span>
+                </p>
+                <p class="text-2xl font-bold text-center mt-3" style="color: #B45309;">
+                    Living things (like you!) are also MATTER!
+                    <br>
+                    <span class="text-xl">(สิ่งมีชีวิต (อย่างเธอ!) ก็เป็น สสาร เหมือนกัน!)</span>
+                </p>
+            </div>
+        </section>
+
+        <!-- The Real Connection -->
+        <section class="note-card">
+            <h2 class="card-header" style="color: #3B82F6;">
+                <span>🧱</span>
+                The Real Connection (ความเชื่อมโยงที่แท้จริง)
+            </h2>
+            <p class="text-lg text-gray-700 mb-4">
+                Atoms and cells are not separate. They are part of a team! Think of it like building with blocks.
+                <br>
+                <span class="text-md text-gray-600">(อะตอมกับเซลล์ไม่ได้แยกจากกัน แต่เป็นทีมเดียวกัน! ลองนึกถึงการต่อบล็อก)</span>
+            </p>
+            <div class="flex flex-col items-center">
+                <!-- Step 1: Atoms -->
+                <div class="p-4 rounded-full text-center shadow-md" style="background-color: #DBEAFE; color: #1E40AF;">
+                    <span class="text-4xl">⚛️</span>
+                    <h3 class="text-lg font-bold">1. Start with ATOMS (เริ่มต้นด้วย อะตอม)</h3>
+                    <p class="text-sm">(The smallest, non-living blocks / บล็อกที่เล็กที่สุดและไม่มีชีวิต)</p>
+                </div>
+                
+                <div class="text-4xl font-bold text-blue-400 my-2">⬇️</div>
+
+                <!-- Step 2: Molecules -->
+                <div class="p-4 rounded-full text-center shadow-md" style="background-color: #D1FAE5; color: #065F46;">
+                    <span class="text-4xl">💧</span>
+                    <h3 class="text-lg font-bold">2. Atoms make MOLECULES (อะตอมสร้าง โมเลกุล)</h3>
+                    <p class="text-sm">(e.g., Water H₂O, Proteins / เช่น น้ำ, โปรตีน)</p>
+                </div>
+                
+                <div class="text-4xl font-bold text-green-400 my-2">⬇️</div>
+
+                <!-- Step 3: Cell Parts -->
+                <div class="p-4 rounded-full text-center shadow-md" style="background-color: #FEF9C3; color: #854D0E;">
+                    <span class="text-4xl">🧬</span>
+                    <h3 class="text-lg font-bold">3. Molecules make CELL PARTS (โมเลกุลสร้าง ส่วนประกอบของเซลล์)</h3>
+                    <p class="text-sm">(e.g., Nucleus / เช่น นิวเคลียส)</p>
+                </div>
+
+                <div class="text-4xl font-bold text-yellow-400 my-2">⬇️</div>
+                
+                <!-- Step 4: Cell -->
+                <div class="p-4 rounded-full text-center shadow-md" style="background-color: #FCE7F3; color: #9D174D;">
+                    <span class="text-4xl">🦠</span>
+                    <h3 class="text-lg font-bold">4. Cell Parts make a CELL! (ส่วนประกอบของเซลล์สร้าง เซลล์!)</h3>
+                    <p class="text-sm">(A whole, <strong>living</strong> cell / เซลล์ที่<strong>มีชีวิต</strong>ทั้งเซลล์)</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Summary -->
+        <section class="note-card" style="background-color: #FDF2F8; border: 2px solid #EC4899;">
+            <h2 class="card-header" style="color: #DB2777;">
+                <span>📌</span>
+                Summary: What to Remember! (สรุป: สิ่งที่ต้องจำ!)
+            </h2>
+            <ul class="space-y-4">
+                <li class="flex items-start text-lg">
+                    <span class="text-2xl mr-3">1️⃣</span>
+                    <div>
+                        <strong class="text-gray-800">Everything is Matter (ทุกอย่างคือสสาร)</strong>
+                        <p class="text-md text-gray-600">Living (คน, ต้นไม้) and non-living (หิน, น้ำ) are all matter. (สิ่งมีชีวิตและไม่มีชีวิต ล้วนเป็นสสาร)</p>
+                    </div>
+                </li>
+                <li class="flex items-start text-lg">
+                    <span class="text-2xl mr-3">2️⃣</span>
+                    <div>
+                        <strong class="text-gray-800">Atoms are Everywhere (อะตอมมีอยู่ทุกที่)</strong>
+                        <p class="text-md text-gray-600">Because everything is matter, <strong>everything is made of ATOMS</strong>. (เพราะทุกอย่างเป็นสสาร <strong>ทุกอย่างจึงทำมาจากอะตอม</strong>)</p>
+                    </div>
+                </li>
+                <li class="flex items-start text-lg">
+                    <span class="text-2xl mr-3">3️⃣</span>
+                    <div>
+                        <strong class="text-gray-800">Cells are Made of Atoms (เซลล์ทำมาจากอะตอม)</strong>
+                        <p class="text-md text-gray-600">A cell is a special, *living* structure built from atoms. (เซลล์คือโครงสร้างพิเศษที่ *มีชีวิต* ซึ่งสร้างขึ้นจากอะตอม)</p>
+                    </div>
+                </li>
+                <li class="flex items-start text-lg">
+                    <span class="text-2xl mr-3">4️⃣</span>
+                    <div>
+                        <strong class="text-gray-800">Science is Connected (วิทยาศาสตร์เชื่อมโยงกัน)</strong>
+                        <p class="text-md text-gray-600">This is why <strong>Chemical Reactions (ปฏิกิริยาเคมี)</strong> can happen inside living cells! (นี่คือเหตุผลว่าทำไม ปฏิกิริยาเคมี ถึงเกิดขึ้นภายในเซลล์ได้!)</p>
+                    </div>
+                </li>
+            </ul>
+        </section>
+
+    </main>
+
+</body>
+</html>
